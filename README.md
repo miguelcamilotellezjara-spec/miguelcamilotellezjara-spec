@@ -1,6 +1,7 @@
 # Hi, I'm Miguel 👋
 ### Python Developer & Network Engineering Student
 
+- 🎓 **Academic Goal:** Pursuing a PhD in Computer Science (Target: NYU) | Focus: Networks & Data Systems
 - 🐍 **Specialization:** Python Automation, Scripting, & Custom Data Processing
 - 🌐 **Networking:** CCNA 1 Certified | Network Utilities & Packet Tracer Scripting
 - 🛠️ **Core Tech:** Python 3.x, Pandas, SymPy, Git, Cisco Packet Tracer
